@@ -92,3 +92,6 @@ If the weapon does have valid livery colors, then the process is pretty much the
 Like the tints, livery colors are managed by index numbers, so the livery colors must be added according to their corresponding index number. You can check the already created files for MK2 weapons if you wish to see the correct order for livery colors.
 #### Styles
 Here, inside the `<Styles>` element is where the actual liveries are added. You create a `<Style Name="Name" Price="0">0</Style>` for each livery, the `Name` attribute is the name displayed in the in-game menu, the `Price` attribute is the price of that livery and the content of the element is the Hash (type Uint32) of that livery.
+
+## Default and none elements
+Let's say you purchased a suppressor but now you want to remove it, that's what the "none element" is for. It must be added for each component type that where it's possible to entirely remove attachments, otherwise, you won't be able to remove attachments... at least not via Jacob's store. To add a none element you simply add `<Attachment Name="None" Price="0">4294967295</Attachment>` or `<Style Name="None" Price="0">4294967295</Style>` if it's for the liveries section. The `Name` attribute and the element's content must have those values, the `Price` attribute can be modified.
