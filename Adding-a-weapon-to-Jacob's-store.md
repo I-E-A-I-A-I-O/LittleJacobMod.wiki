@@ -51,6 +51,13 @@ MK2 and normal weapons are added in the same submenus in-game, the only differen
       <Attachment Name="None" Price="199">4294967295</Attachment>
       <Attachment Name="Name" Price="16000">0</Attachment>
     </Scope>
+    <Varmod>
+      <Attachment Name="None" Price="199">4294967295</Attachment>
+      <Attachment Name="Name" Price="16000">0</Attachment>
+    </Varmod>
+    <Barrel>
+      <Attachment Name="Name" Price="16000">0</Attachment>
+    </Barrel>
     <Flashlight>
       <Attachment Name="None" Price="199">4294967295</Attachment>
       <Attachment Name="Name" Price="7000">0</Attachment>
