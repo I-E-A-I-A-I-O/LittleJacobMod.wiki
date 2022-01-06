@@ -61,20 +61,20 @@ MK2 and normal weapons are added in the same submenus in-game, the only differen
 
 ## Flags
 Flags are used to inform the script which components are valid for this weapon.
-- Muzzle: Set whether or not this weapon has any muzzle attachments (suppressor, flat muzzle brake, etc...)
-- Clip: Set whether or not this weapon has any clip components (extended clip, drum/box magazine, etc...)
-- Barrel: Set whether or not this weapon has any barrel components (normally used in MK2 weapons for the default and heavy barrel)
-- Grip: Set whether or not this weapon has any grip components
-- Scope: Set whether or not this weapon has scope components (holographic sights, iron sights, thermal scopes, etc...)
-- Camo: Set whether or not this weapon has any camo components (AKA weapon livery)
-- Tint: Set whether or not this weapon has tints
-- Flashlight: Set whether or not this weapon has any flashlight components
-- Varmod: Set whether or not this weapon has any varmod components (AKA Luxury Finish)
+- Muzzle: Set whether or not this weapon has any muzzle attachments (suppressor, flat muzzle brake, etc...).
+- Clip: Set whether or not this weapon has any clip components (extended clip, drum/box magazine, etc...).
+- Barrel: Set whether or not this weapon has any barrel components (normally used in MK2 weapons for the default and heavy barrel).
+- Grip: Set whether or not this weapon has any grip components.
+- Scope: Set whether or not this weapon has scope components (holographic sights, iron sights, thermal scopes, etc...).
+- Camo: Set whether or not this weapon has any camo components (AKA weapon livery).
+- Tint: Set whether or not this weapon has tints.
+- Flashlight: Set whether or not this weapon has any flashlight components.
+- Varmod: Set whether or not this weapon has any varmod components (AKA Luxury Finish).
 
 ## Weapon information
-- Name: The name of the weapon, this will be used in the in-game menu
-- Price: The price of the weapon
-- Hash: The hash of the weapon (type Uint32)
+- Name: The name of the weapon, this will be used in the in-game menu.
+- Price: The price of the weapon.
+- Hash: The hash of the weapon (type Uint32).
 
 ## Attachments
 ### Tints
@@ -82,7 +82,7 @@ If you weapon has tints, then the `<Tints>` element must be created, inside it a
 
 Tints in GTA are managed with index numbers instead of hashes, so the `<Tint>` elements must be ordered according to their index number in GTA. You can check the already created files for normal and MK2 weapons to see the correct tint order.
 ### Muzzle, Flashlight, Clip, Scope, Barrel, Varmod, Grip
-Here, inside the base element (that could be `<Muzzle>` or `<Scope>` whatever you're editing), you create a ` <Attachment Name="Name" Price="0">0</Attachment>` for each component. The `Name` attribute would be the name displayed in the in-game menu, the `Price` attribute is the price for that component and the content of the element would be the Hash (type Uint32) of that component
+Here, inside the base element (that could be `<Muzzle>` or `<Scope>` whatever you're editing), you create a ` <Attachment Name="Name" Price="0">0</Attachment>` for each component. The `Name` attribute would be the name displayed in the in-game menu, the `Price` attribute is the price for that component and the content of the element would be the Hash (type Uint32) of that component.
 ### Camos
 #### Colors
 This would be the livery colors for the weapon liveries. If the weapon has livery components but the colors can't be changed, then you can leave the `<Colors>` element empty. 
@@ -91,3 +91,4 @@ If the weapon does have valid livery colors, then the process is pretty much the
 
 Like the tints, livery colors are managed by index numbers, so the livery colors must be added according to their corresponding index number. You can check the already created files for MK2 weapons if you wish to see the correct order for livery colors.
 #### Styles
+Here, inside the `<Styles>` element is where the actual liveries are added. You create a `<Style Name="Name" Price="0">0</Style>` for each livery, the `Name` attribute is the name displayed in the in-game menu, the `Price` attribute is the price of that livery and the content of the element is the Hash (type Uint32) of that livery.
