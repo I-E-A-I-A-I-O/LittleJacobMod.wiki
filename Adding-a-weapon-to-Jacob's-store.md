@@ -72,7 +72,7 @@ Flags are used to inform the script which components are valid for this weapon.
 - Varmod: Set whether or not this weapon has any varmod components (AKA Luxury Finish).
 
 ## Weapon information
-- Name: The name of the weapon, this will be used in the in-game menu.
+- Name: The weapon name displayed in the in-game menu.
 - Price: The price of the weapon.
 - Hash: The hash of the weapon (type Uint32).
 
