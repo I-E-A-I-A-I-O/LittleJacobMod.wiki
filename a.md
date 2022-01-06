@@ -72,4 +72,8 @@ Flags are used to inform the script which components are valid for this weapon.
 - Price: The price of the weapon
 - Hash: The hash of the weapon (type Uint32)
 
-##
+## Attachments
+### Tints
+If you weapon has tints, then the `<Tints>` element must be created, inside it a `<Tint Price="0">Tint Name</Tint>` is created for each tint, the "Price" attribute being the price of that tint and the content of the element the name of the tint that will be displayed in the in-game menu. Tints in GTA are managed with index numbers instead of hashes, so the `<Tint>` elements must be ordered according to their index number in GTA. You can check the already created files for normal and MK2 weapons to see the correct tint order.
+### Muzzle, Flashlight, Clip, Scope, Barrel, Varmod, Grip
+Here, inside the base element (that could be `<Muzzle>` or `<Scope>` whatever you're editing), you create a ` <Attachment Name="Name" Price="0">0</Attachment>` for each component. The name attribute would be the name displayed in the in-game menu, the price is the price for that component and the content of the element would be the Hash (type Uint32) of that
