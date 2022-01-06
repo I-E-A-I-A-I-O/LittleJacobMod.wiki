@@ -93,5 +93,10 @@ Like the tints, livery colors are managed by index numbers, so the livery colors
 #### Styles
 Here, inside the `<Styles>` element is where the actual liveries are added. You create a `<Style Name="Name" Price="0">0</Style>` for each livery, the `Name` attribute is the name displayed in the in-game menu, the `Price` attribute is the price of that livery and the content of the element is the Hash (type Uint32) of that livery.
 
-## Default and none elements
-Let's say you purchased a suppressor but now you want to remove it, that's what the "none element" is for. It must be added for each component type that where it's possible to entirely remove attachments, otherwise, you won't be able to remove attachments... at least not via Jacob's store. To add a none element you simply add `<Attachment Name="None" Price="0">4294967295</Attachment>` or `<Style Name="None" Price="0">4294967295</Style>` if it's for the liveries section. The `Name` attribute and the element's content must have those values, the `Price` attribute can be modified.
+## None elements
+Let's say you purchased a suppressor but now you want to remove it, that's what the "none element" is for. It must be added for each component type where it's **possible to entirely remove attachments**, otherwise, you won't be able to remove attachments... at least not via Jacob's store. To add a none element you simply add `<Attachment Name="None" Price="0">4294967295</Attachment>` or `<Style Name="None" Price="0">4294967295</Style>` if it's for the liveries section. The `Name` attribute and the element's content must have those values, the `Price` attribute can be modified.
+
+In some component types like the `<Clip>`, the none element is not valid since it's not possible to entirely remove the clip component. For the `<Scope>` the none element is valid on most weapons except snipers, snipers can't have their scope completely removed (I think), they use a default scope instead.
+
+## Hashes
+If you don't have the hashes for the components or the weapon, you must be wondering "How the fuck do I get the hashes?", that's simple, you can use [this calculator](https://wiki.altv.mp/wiki/Scripting:Joaat), the value you need is the Uint32 one. To get the hash you need at least the component/weapon name. Some examples of valid names are `WEAPON_KNIFE`, `WEAPON_MICROSMG`, `COMPONENT_AT_SCOPE_MACRO`, `COMPONENT_SMG_CLIP_02`.
