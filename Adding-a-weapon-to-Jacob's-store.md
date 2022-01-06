@@ -1,3 +1,7 @@
+# Requirements
+- Basic XML knowledge
+- A text editor
+
 # Weapon folders 
 In these folders all the weapon files are stored, shotguns go in the shotgun folder, rifles in the rifles folder, and so on... They will be structured in the same way in the in-game menu, so if you add a shotgun in the rifles folder, then that shotgun will show up in the rifles submenu in-game as well.
 
@@ -74,6 +78,16 @@ Flags are used to inform the script which components are valid for this weapon.
 
 ## Attachments
 ### Tints
-If you weapon has tints, then the `<Tints>` element must be created, inside it a `<Tint Price="0">Tint Name</Tint>` is created for each tint, the "Price" attribute being the price of that tint and the content of the element the name of the tint that will be displayed in the in-game menu. Tints in GTA are managed with index numbers instead of hashes, so the `<Tint>` elements must be ordered according to their index number in GTA. You can check the already created files for normal and MK2 weapons to see the correct tint order.
+If you weapon has tints, then the `<Tints>` element must be created, inside it a `<Tint Price="0">Tint Name</Tint>` is created for each tint, the `Price` attribute being the price of that tint and the content of the element the name of the tint that will be displayed in the in-game menu. 
+
+Tints in GTA are managed with index numbers instead of hashes, so the `<Tint>` elements must be ordered according to their index number in GTA. You can check the already created files for normal and MK2 weapons to see the correct tint order.
 ### Muzzle, Flashlight, Clip, Scope, Barrel, Varmod, Grip
-Here, inside the base element (that could be `<Muzzle>` or `<Scope>` whatever you're editing), you create a ` <Attachment Name="Name" Price="0">0</Attachment>` for each component. The name attribute would be the name displayed in the in-game menu, the price is the price for that component and the content of the element would be the Hash (type Uint32) of that
+Here, inside the base element (that could be `<Muzzle>` or `<Scope>` whatever you're editing), you create a ` <Attachment Name="Name" Price="0">0</Attachment>` for each component. The `Name` attribute would be the name displayed in the in-game menu, the `Price` attribute is the price for that component and the content of the element would be the Hash (type Uint32) of that component
+### Camos
+#### Colors
+This would be the livery colors for the weapon liveries. If the weapon has livery components but the colors can't be changed, then you can leave the `<Colors>` element empty. 
+
+If the weapon does have valid livery colors, then the process is pretty much the same as with the tints. Inside the `<Colors>` element you create a `<Color Price="0">Color Name</Color>` for each livery color, the `Price` attribute being the price of that color and the content of the element being the name displayed in the in-game menu. 
+
+Like the tints, livery colors are managed by index numbers, so the livery colors must be added according to their corresponding index number. You can check the already created files for MK2 weapons if you wish to see the correct order for livery colors.
+#### Styles
