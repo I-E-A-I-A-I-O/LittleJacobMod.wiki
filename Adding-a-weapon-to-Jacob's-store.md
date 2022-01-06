@@ -13,7 +13,6 @@ MK2 and normal weapons are added in the same submenus in-game, the only differen
 ```xml
 <Weapon>
   <Flags>
-    <SaveFileWeapon>true</SaveFileWeapon>
     <Muzzle>false</Muzzle>
     <Clip>false</Clip>
     <Barrel>false</Barrel>
@@ -85,7 +84,7 @@ Flags are used to inform the script which components are valid for this weapon.
 
 ## Attachments
 ### Tints
-If you weapon has tints, then the `<Tints>` element must be created, inside it a `<Tint Price="0">Tint Name</Tint>` is created for each tint, the `Price` attribute being the price of that tint and the content of the element the name of the tint that will be displayed in the in-game menu. 
+If you weapon has tints, then the `<Tints>` element must be created, inside it a `<Tint Price="0">Tint Name</Tint>` is created for each tint, the `Price` attribute is the price of the tint and the content of the element is the name that will be displayed in the in-game menu. 
 
 Tints in GTA are managed with index numbers instead of hashes, so the `<Tint>` elements must be ordered according to their index number in GTA. You can check the already created files for normal and MK2 weapons to see the correct tint order.
 ### Muzzle, Flashlight, Clip, Scope, Barrel, Varmod, Grip
