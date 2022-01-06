@@ -10,7 +10,7 @@ In these folders all the weapon files are stored, shotguns go in the shotgun fol
 MK2 and normal weapons are added in the same submenus in-game, the only difference is that MK2 weapons are added after the normal weapons, so they are at the bottom of the list.
 
 # Weapon file structure
-```
+```xml
 <Weapon>
   <Flags>
     <SaveFileWeapon>true</SaveFileWeapon>
