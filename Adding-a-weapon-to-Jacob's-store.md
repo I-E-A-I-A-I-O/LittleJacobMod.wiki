@@ -84,7 +84,7 @@ Flags are used to inform the script which components are valid for this weapon.
 
 ## Attachments
 ### Tints
-If you weapon has tints, then the `<Tints>` element must be created, inside it a `<Tint Price="0">Tint Name</Tint>` is created for each tint, the `Price` attribute is the price of the tint and the content of the element is the name that will be displayed in the in-game menu. 
+If the weapon has tints, then the `<Tints>` element must be created, inside it a `<Tint Price="0">Tint Name</Tint>` is created for each tint, the `Price` attribute is the price of the tint and the content of the element is the name that will be displayed in the in-game menu. 
 
 Tints in GTA are managed with index numbers instead of hashes, so the `<Tint>` elements must be ordered according to their index number in GTA. You can check the already created files for normal and MK2 weapons to see the correct tint order.
 ### Muzzle, Flashlight, Clip, Scope, Barrel, Varmod, Grip
